@@ -1,3 +1,0 @@
-hello world 
-hello apache beam
-lets try apache beam

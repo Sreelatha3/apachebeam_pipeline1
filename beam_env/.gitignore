@@ -1,1 +1,17 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Ignore the virtual environment internal folders
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+
+# Ignore credentials and private keys
 gcs_acc_service_key.json
+
+# Ignore OS junk files
+.DS_Store
+Thumbs.db
